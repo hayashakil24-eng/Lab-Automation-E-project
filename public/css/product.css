@@ -1,0 +1,397 @@
+/* Navbar Styling */
+header.header {
+  background-color: #3498DB; /* Sky Blue */
+  padding: 12px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+header.header .logo {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+header.header .logo:hover {
+  color: #eaf6fd; /* Lighter blue-white hover */
+}
+
+header.header .nav .nav-link {
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+header.header .nav .nav-link:hover,
+header.header .nav .nav-link.active {
+  background-color: #217DBB; /* Dark Blue hover */
+  color: #fff;
+}
+
+
+/* Desktop Navbar */
+nav.d-xl-flex ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav.d-xl-flex ul li a {
+    text-decoration: none;
+    color: #ECF0F1; /* Light Grey text */
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+nav.d-xl-flex ul li a:hover,
+nav.d-xl-flex ul li a.active {
+    color: #fff;
+    background-color: #3498DB; /* Sky Blue */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Dropdown Effect */
+nav.d-xl-flex ul li.dropdown:hover > ul {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+    transition: all 0.3s ease;
+}
+
+nav.d-xl-flex ul li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 10px 0;
+    min-width: 180px;
+    z-index: 999;
+}
+
+nav.d-xl-flex ul li ul li a {
+    display: block;
+    padding: 8px 15px;
+    color: #333;
+    font-weight: 400;
+}
+
+nav.d-xl-flex ul li ul li a:hover {
+    background: #3498DB; /* Light Blue */
+    color: #fff;
+}
+
+/* Mobile Navbar */
+.mobile-nav-toggle {
+    font-size: 28px;
+    cursor: pointer;
+    color: #3498DB; /* Light Blue */
+    transition: 0.3s;
+    z-index: 1001;
+}
+
+nav.mobile-active {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 61, 98, 0.95); /* Dark Blue overlay */
+    display: block !important;
+    overflow-y: auto;
+    padding-top: 60px;
+    z-index: 1000;
+}
+
+nav.mobile-active ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0 20px;
+}
+
+nav.mobile-active ul li a {
+    color: #fff;
+    font-size: 18px;
+    padding: 12px 0;
+}
+
+/* Mobile toggler animation */
+.mobile-nav-toggle.bi-x {
+    transform: rotate(90deg);
+    transition: transform 0.3s ease;
+}
+
+/* Media Queries */
+@media (min-width: 1200px) {
+    nav.d-xl-flex {
+        display: flex !important;
+    }
+    .mobile-nav-toggle {
+        display: none;
+    }
+}
+
+.product-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.product-form .form-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product-form .form-group {
+    flex: 1 1 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-form input[type="date"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.product-form .form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.product-form .btn-submit,
+.product-form .btn-back {
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .product-form .form-row {
+        flex-direction: column;
+    }
+    .product-form .form-actions {
+        flex-direction: column;
+    }
+    .product-form .btn-submit,
+    .product-form .btn-back {
+        width: 100%;
+    }
+}
+
+/* Container */
+.product-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Table */
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.product-table th,
+.product-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.product-table th {
+    background-color: #0A3D62; /* Dark Blue */
+    color: #fff;
+}
+
+.product-table td .btn-edit {
+    background-color: #3498DB; /* Light Blue */
+    color: #fff;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.product-table td .btn-delete {
+    background-color: #dc3545; /* Red (unchanged) */
+    color: #fff;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+/* Responsive table */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Form */
+.product-form .form-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.product-form .form-group {
+    flex: 1 1 200px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-form input[type="date"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+/* Buttons */
+.product-form .form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.product-form .btn-submit,
+.product-form .btn-back {
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .product-form .form-row {
+        flex-direction: column;
+    }
+    .product-form .form-actions {
+        flex-direction: column;
+    }
+    .product-form .btn-submit,
+    .product-form .btn-back {
+        width: 100%;
+    }
+}
+
+.mobile-nav-toggle {
+    position: relative;
+    z-index: 9999; /* product form z-index se upar */
+}
+
+nav.mobile-active {
+    z-index: 9998;
+}
+
+/* Mobile Navbar (Vertical) */
+nav.mobile-active {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 61, 98, 0.95); /* Dark Blue overlay */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    z-index: 9999;
+}
+
+nav.mobile-active ul {
+    flex-direction: column;
+    display: flex;
+    gap: 25px;
+}
+
+nav.mobile-active ul li a {
+    font-size: 20px;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav.mobile-active ul li a:hover,
+nav.mobile-active ul li a.active {
+    background-color: #3498DB; /* Light Blue */
+    color: #fff;
+}
+
+/* Toggler Icon on top-right */
+.mobile-nav-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    font-size: 28px;
+    color: #fff;
+    z-index: 10000;
+}
+/* responsive.css */
+
+@media (max-width: 991px) {
+  nav {
+    display: none; /* default hidden */
+    flex-direction: column;
+    width: 100%;
+    background: #fff; /* ya apke header ka bg color */
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 1rem;
+    z-index: 1000;
+  }
+
+  nav.mobile-active {
+    display: flex; /* toggler par click hone ke baad show hoga */
+  }
+
+  nav ul.nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav ul.nav .nav-link {
+    padding: 10px 0;
+    display: block;
+    width: 100%;
+  }
+
+  /* Login/Register buttons bhi neeche stack hon */
+  .auth-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 1rem;
+  }
+
+  .auth-buttons a,
+  .auth-buttons form button {
+    width: 100%;
+  }
+}
+  .process-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+  .process-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  }
+  .card-img-top {
+  height: 220px;   /* Adjust height as needed */
+  object-fit: cover;
+}

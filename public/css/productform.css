@@ -1,0 +1,241 @@
+/* 🌟 Common Styling for Products & Testings Tables */
+
+.product-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.page-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Table Styling */
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.product-table th,
+.product-table td {
+    border: 1px solid #ddd;
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.product-table th {
+    background-color: #f8f8f8;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #555;
+}
+
+.product-table tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+.product-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Buttons */
+.btn-submit {
+    background-color: #0284ee;
+    color: #fff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #075eb1;
+    color: #ffffff;
+}
+
+.btn-edit {
+    background-color: #2196F3;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn-edit:hover {
+    background-color: #0b7dda;
+}
+
+.btn-delete {
+    background-color: #f44336;
+    color: #fff;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-delete:hover {
+    background-color: #da190b;
+}
+
+/* Form Styling */
+.product-form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.product-form label {
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.product-form input,
+.product-form select {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    width: 100%;
+}
+
+/* Mobile nav hidden by default */
+.mobile-nav {
+    display: none;
+    background: #fff;
+    padding: 100px;
+}
+
+/* When toggler active */
+.mobile-active .mobile-nav {
+    display: block;
+}/* Mobile Nav Hidden */
+.mobile-nav {
+  display: none;
+  flex-direction: column;
+  background: #fff;
+  padding: 20px;
+  border-top: 2px solid #eee;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  animation: slideDown 0.3s ease;
+}
+
+.mobile-nav.active {
+  display: flex;
+}
+
+.mobile-nav .nav-link {
+  padding: 10px 0;
+  font-weight: 500;
+  color: #333;
+}
+
+.mobile-nav .nav-link.active {
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+.mobile-nav .btn {
+  border-radius: 8px;
+}
+
+/* Simple animation */
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Mobile nav hidden by default */
+.mobile-nav {
+    position: fixed;
+    top: 0;
+    right: 100%;
+    width: 100%;
+    height: 100%;
+      background-color: #1e92c0; /* Sky Blue color */
+    z-index: 9999;
+    transition: right 0.3s ease;
+    padding-top: 70px; /* adjust if header is sticky */
+    box-shadow: -3px 0 10px rgba(0,0,0,0.1);
+}
+
+/* Show when active */
+.mobile-nav.show {
+    right: 1000;
+}
+
+/* Mobile auth buttons inside mobile nav */
+.mobile-nav .auth-buttons {
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
+}
+.btn-sky {
+    background-color: #1664da; /* Sky Blue */
+    color: #fff;
+    border: 1px solid #8796eb;
+    transition: 0.3s;
+}
+
+.btn-sky:hover {
+    background-color: #1d3577; /* Darker Sky Blue on hover */
+    border-color: #8da7ff;
+    color: #fff;
+}
+
+.content-subtitle {
+  display: inline-block;
+  font-size: 1.25rem;       /* size bada */
+  font-weight: 700;         /* bold */
+  text-transform: uppercase;/* caps for modern feel */
+  letter-spacing: 2px;      /* space between letters */
+  color: #ff4d4d;           /* highlight color (change as needed) */
+  position: relative;
+  margin-bottom: 15px;
+}
+
+.content-subtitle::after {
+  content: "";
+  display: block;
+  width: 50px;              /* underline width */
+  height: 3px;              /* underline thickness */
+  background: #ff4d4d;      /* same as text color */
+  margin-top: 5px;
+  border-radius: 2px;       /* smooth edges */
+}
+
+.team-img1 {
+  width: 200px;     /* image ki width fix */
+  height: 270px;    /* image ki height fix */
+  object-fit: cover; /* crop karke fit karega */
+  border-radius: 50%; /* circle bana dega */
+  border: 3px solid #eee; /* halka sa border (optional) */
+}
+
+.team-img {
+  width: 250px;        /* normal/balanced size */
+  height: 250px;
+  object-fit: cover;   /* image crop hoke circle ke andar fit hogi */
+  border-radius: 50%;  /* circle shape */
+  border: 3px solid #eee; /* halka border (optional) */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* thoda stylish shadow (optional) */
+}
+
